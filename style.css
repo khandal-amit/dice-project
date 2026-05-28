@@ -1,0 +1,45 @@
+.paras{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 285px;
+    font-size: x-large;
+    color: aqua
+}
+.container{
+    background-color: gray;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 10px;
+}
+
+.imgs{
+  display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;   
+}
+h1{
+    display: flex;
+    justify-content: center;
+    color: aquamarine;
+}
+
+button{
+    width: 150px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: blue;
+    color: white;
+}
+
+.bb{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+}
